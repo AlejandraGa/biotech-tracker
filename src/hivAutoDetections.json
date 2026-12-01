@@ -1,12 +1,13 @@
 {
- "lastRun": "2026-11-30",
+ "lastRun": "2026-12-01",
  "model": "claude-haiku-5-5",
  "claudeKey": "rejected (HTTP 401)",
  "claudeCalls": 0,
  "sources": {
   "ch-new": {
    "body": "Swissmedic",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 404"
   },
   "mhra-biktarvy": {
    "body": "MHRA",
@@ -162,7 +163,8 @@
   },
   "be-cbip": {
    "body": "RIZIV",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 404"
   },
   "dk-ongoing": {
    "body": "Medicinradet",
