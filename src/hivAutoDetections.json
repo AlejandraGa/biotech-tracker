@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10",
+ "lastRun": "2026-12-11",
  "model": "claude-haiku-5-5",
  "claudeKey": "rejected (HTTP 401)",
  "claudeCalls": 0,
@@ -163,8 +163,7 @@
   },
   "be-cbip": {
    "body": "RIZIV",
-   "ok": false,
-   "error": "HTTP 404"
+   "ok": true
   },
   "dk-ongoing": {
    "body": "Medicinradet",
