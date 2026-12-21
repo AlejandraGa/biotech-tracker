@@ -90,9 +90,9 @@
   "since": "2026-10-13"
  },
  "hc-sunlenca:sunlenca": {
-  "hash": "235a5aa06975d548",
-  "snippet": "[{\"drug_code\":102149,\"class_name\":\"Human\",\"drug_identification_number\":\"02532468\",\"brand_name\":\"SUNLENCA\",\"descriptor\":\"\",\"number_of_ais\":\"1\",\"ai_group_no\":\"0164221001\",\"company_name\":\"GILEAD SCIENCES CANADA INC\",\"last_update_date\":\"2026-09-10\"},{\"drug_code\":102150,\"class_name\":\"Human\",\"drug_identification_number\":\"02532476\",\"brand_name\":\"SUNLENCA\",\"descriptor\":\"SINGLE-DOSE VIALS\",\"number_of_ais\":\"1\",\"ai_group_no\":\"0164221001\",\"company_name\":\"GILEAD SCIENCES CANADA INC\",\"last_update_date\":\"2026-09-10\"}]",
-  "since": "2026-10-18"
+  "hash": "e3b0c44298fc1c14",
+  "snippet": "",
+  "since": "2026-12-21"
  },
  "hc-dovato:dovato": {
   "hash": "c7c8f1d6d50e436b",

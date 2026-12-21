@@ -43,11 +43,13 @@
   },
   "hc-biktarvy": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   "hc-bixlenvo": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   "hc-sunlenca": {
    "body": "Health Canada",
