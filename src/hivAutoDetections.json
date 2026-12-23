@@ -191,18 +191,15 @@
   },
   "pbac-sunlenca": {
    "body": "PBAC",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   "pbac-cab-rpv": {
    "body": "PBAC",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   "pbac-apretude": {
    "body": "PBAC",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   }
  },
  "detections": []
