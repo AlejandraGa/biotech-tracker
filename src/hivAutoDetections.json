@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-22",
+ "lastRun": "2026-12-23",
  "model": "claude-haiku-5-5",
  "claudeKey": "rejected (HTTP 401)",
  "claudeCalls": 0,
@@ -191,15 +191,18 @@
   },
   "pbac-sunlenca": {
    "body": "PBAC",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "pbac-cab-rpv": {
    "body": "PBAC",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "pbac-apretude": {
    "body": "PBAC",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   }
  },
  "detections": []
