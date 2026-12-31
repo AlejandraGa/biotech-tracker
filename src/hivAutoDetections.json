@@ -195,13 +195,11 @@
   },
   "pbac-cab-rpv": {
    "body": "PBAC",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "pbac-apretude": {
    "body": "PBAC",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  },
  "detections": []
