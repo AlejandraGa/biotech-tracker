@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-30",
+ "lastRun": "2026-12-31",
  "model": "claude-haiku-5-5",
  "claudeKey": "rejected (HTTP 401)",
  "claudeCalls": 0,
@@ -195,11 +195,13 @@
   },
   "pbac-cab-rpv": {
    "body": "PBAC",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "pbac-apretude": {
    "body": "PBAC",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  },
  "detections": []
