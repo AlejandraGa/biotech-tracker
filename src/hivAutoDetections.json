@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-31",
+ "lastRun": "2027-01-01",
  "model": "claude-haiku-5-5",
  "claudeKey": "rejected (HTTP 401)",
  "claudeCalls": 0,
@@ -43,35 +43,43 @@
   },
   "hc-biktarvy": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-bixlenvo": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-sunlenca": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-dovato": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-cab-rpv": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-yeztugo": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-apretude": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "hc-idvynso": {
    "body": "Health Canada",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed"
   },
   "gba-list": {
    "body": "G-BA",
@@ -163,7 +171,8 @@
   },
   "be-cbip": {
    "body": "RIZIV",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 404"
   },
   "dk-ongoing": {
    "body": "Medicinradet",
